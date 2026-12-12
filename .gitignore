@@ -10,5 +10,4 @@ __pycache__/
 # Les fichiers de donnees suivis par DVC sont ignores par data/.gitignore (cree par "dvc add").
 
 models/
-metrics/
 reports/
